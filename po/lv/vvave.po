@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the vvave package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: vvave\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-11-08 10:38+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -21,7 +22,7 @@ msgstr ""
 #: src/main.cpp:78
 #, kde-format
 msgid "Organize and listen to your music."
-msgstr "Sakārtojiet un klausieties ierīcē esošo mūziku"
+msgstr "Sakārtojiet un klausieties ierīcē esošo mūziku."
 
 #: src/main.cpp:83 src/main.cpp:84
 #, kde-format
@@ -48,12 +49,12 @@ msgstr "Vai tiešām vēlaties apturēt mūzikas atskaņošanu un iziet?"
 #: src/main.qml:424 src/widgets/SettingsView/SettingsDialog.qml:87
 #, kde-format
 msgid "Ask before closing if music is playing"
-msgstr "Jautājiet pirms aizvēršanas, ja kaut ko atskaņo"
+msgstr "Jautāt pirms aizvēršanas, ja tiek atskaņota mūzika"
 
 #: src/main.qml:432
 #, kde-format
 msgid "Save current playlist session"
-msgstr "Saglabāt šo repertuāru"
+msgstr "Saglabāt pašreizējo atskaņošanas sarakstu"
 
 #: src/main.qml:473 src/widgets/BabeTable/BabeTable.qml:151
 #, kde-format
@@ -84,12 +85,12 @@ msgstr "Saglabāts"
 #: src/main.qml:524
 #, kde-format
 msgid "Track added to playlist"
-msgstr "Celiņš ir pievienots repertuāram"
+msgstr "Celiņš ir pievienots atskaņošanas sarakstam"
 
 #: src/main.qml:551 src/widgets/SleepTimerDialog.qml:11
 #, kde-format
 msgid "Sleep Timer"
-msgstr "Gulēšanas taimeris"
+msgstr "Miega taimeris"
 
 #: src/main.qml:560 src/widgets/SettingsView/ShortcutsDialog.qml:12
 #, kde-format
@@ -191,7 +192,7 @@ msgstr "Klasikas celiņi"
 #, kde-format
 msgctxt "explanation for sleep inhibit during play of music"
 msgid "Playing music"
-msgstr "Atskaņo"
+msgstr "Atskaņo mūziku"
 
 #: src/widgets/AlbumsView.qml:35 src/widgets/FoldersView/FoldersView.qml:54
 #: src/widgets/TracksView.qml:25
@@ -277,7 +278,7 @@ msgstr "Pievienot pie „%1“"
 #: src/widgets/BabeTable/TableMenu.qml:76
 #, kde-format
 msgid "Add to playlist"
-msgstr "Pievienot repertuāram"
+msgstr "Pievienot atskaņošanas sarakstam"
 
 #: src/widgets/BabeTable/TableMenu.qml:86
 #, kde-format
@@ -312,8 +313,8 @@ msgid ""
 "options in the main menu"
 msgstr ""
 "Jums nav sagatavots konts.\n"
-"Varat norādīt savu kontu, klikšķinot te vai zem Kontu opcijas galvenajā "
-"izvēlnē"
+"Varat to sagatavot tūlīt, noklikšķinot te, vai galvenās izvēlnes sadaļā "
+"„Konti“"
 
 #: src/widgets/FocusView.qml:163
 #, kde-format
@@ -333,7 +334,7 @@ msgstr "Koriģējiet meklēšanu"
 #: src/widgets/FocusView.qml:245 src/widgets/MainPlaylist/MainPlaylist.qml:149
 #, kde-format
 msgid "Start putting together your playlist."
-msgstr "Sāciet veidot savu repertuāru."
+msgstr "Sāciet veidot savu atskaņošanas sarakstu."
 
 #: src/widgets/FocusView.qml:499
 #, kde-format
@@ -371,7 +372,7 @@ msgstr "Lai pārlūkotu pēc mapēm, pievienojiet avotiem jaunu mūziku"
 #: src/widgets/FoldersView/FoldersView.qml:138 src/widgets/TracksView.qml:19
 #, kde-format
 msgid "No Tracks!"
-msgstr "Bez celiņiem!"
+msgstr "Celiņu nav!"
 
 #: src/widgets/FoldersView/FoldersView.qml:139
 #, kde-format
@@ -441,22 +442,22 @@ msgstr "Komentārs"
 #: src/widgets/PlaylistsView/PlaylistsView.qml:57
 #, kde-format
 msgid "Your playlist is empty. Start adding new music to it"
-msgstr "Repertuārs ir tukšs. Pievienojiet tam celiņus"
+msgstr "Atskaņošanas saraksts ir tukšs. Pievienojiet tam celiņus"
 
 #: src/widgets/PlaylistsView/PlaylistsView.qml:68
 #, kde-format
 msgid "Remove from playlist"
-msgstr "Noņemt no repertuāra"
+msgstr "Noņemt no atskaņošanas saraksta"
 
 #: src/widgets/PlaylistsView/PlaylistsViewModel.qml:24
 #, kde-format
 msgid "No Playlists!"
-msgstr "Repertuāru nav!"
+msgstr "Atskaņošanas sarakstu nav!"
 
 #: src/widgets/PlaylistsView/PlaylistsViewModel.qml:25
 #, kde-format
 msgid "Start creating new custom playlists"
-msgstr "Sāciet veidot jaunu pielāgotus repertuārus"
+msgstr "Sāciet veidot jaunus pielāgotus atskaņošanas sarakstus"
 
 #: src/widgets/PlaylistsView/PlaylistsViewModel.qml:35
 #, kde-format
@@ -483,7 +484,7 @@ msgstr "Pievienot"
 #: src/widgets/SelectionBar.qml:61
 #, kde-format
 msgid "Queue"
-msgstr "Rindot"
+msgstr "Ierindot"
 
 #: src/widgets/SettingsView/SettingsDialog.qml:38
 #, kde-format
@@ -502,7 +503,7 @@ msgstr ""
 #: src/widgets/SettingsView/SettingsDialog.qml:55
 #, kde-format
 msgid "Playback"
-msgstr "Atskaņot"
+msgstr "Atskaņošana"
 
 #: src/widgets/SettingsView/SettingsDialog.qml:60
 #, kde-format
@@ -512,7 +513,7 @@ msgstr "Saglabāt un atjaunot sesiju"
 #: src/widgets/SettingsView/SettingsDialog.qml:61
 #, kde-format
 msgid "Resume the last session playlist."
-msgstr "Turpināt atskaņot pēdējās sesijas repertuāru."
+msgstr "Turpināt atskaņot pēdējās sesijas atskaņošanas sarakstu."
 
 #: src/widgets/SettingsView/SettingsDialog.qml:73
 #, kde-format
@@ -527,7 +528,7 @@ msgstr "Rādīt skaļuma vadīklas."
 #: src/widgets/SettingsView/SettingsDialog.qml:86
 #, kde-format
 msgid "Exiting"
-msgstr "Iziet"
+msgstr "Iziešana"
 
 #: src/widgets/SettingsView/SettingsDialog.qml:100
 #, kde-format
@@ -568,12 +569,13 @@ msgstr "Skenēt automātiski"
 msgid ""
 "Scan all the music sources on startup to keep your collection up to date."
 msgstr ""
-"Ieslēdzoties skenēt visus mūzikas avotus, lai tie vienmēr būtu aktuāli."
+"Palaižot programmu, skenēt visus mūzikas avotus, lai kolekcija vienmēr būtu "
+"aktuāla."
 
 #: src/widgets/SettingsView/SettingsDialog.qml:147
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/widgets/SettingsView/SettingsDialog.qml:152
 #, kde-format
@@ -583,7 +585,7 @@ msgstr "Fokusa skats"
 #: src/widgets/SettingsView/SettingsDialog.qml:153
 #, kde-format
 msgid "Make the focus view the default."
-msgstr "Fokusa skatu padarīt par noklusējumu"
+msgstr "Fokusa skatu padarīt par noklusējumu."
 
 #: src/widgets/SettingsView/SettingsDialog.qml:168
 #, kde-format
@@ -649,7 +651,7 @@ msgstr "Pēc celiņa beigām"
 #: src/widgets/SleepTimerDialog.qml:103
 #, kde-format
 msgid "End of playlist"
-msgstr "Pēc repertuāra beigām"
+msgstr "Pēc atskaņošanas saraksta beigām"
 
 #: src/widgets/SleepTimerDialog.qml:123
 #, kde-format
@@ -659,7 +661,7 @@ msgstr "Izslēgts"
 #: src/widgets/SleepTimerDialog.qml:145
 #, kde-format
 msgid "Close application after"
-msgstr "Aizvērt programmu pēc"
+msgstr "Aizvērt lietotni pēc"
 
 #: src/widgets/SleepTimerDialog.qml:160
 #, kde-format
